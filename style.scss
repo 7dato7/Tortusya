@@ -1,0 +1,209 @@
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  width: 100%;
+}
+
+body {
+  background: #e6d1f8;
+  font-family: "Great Vibes", cursive;
+  font-size: 30px;
+  font-style: normal;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+.container {
+  margin: 0px 130px;
+}
+
+.nav {
+  margin: 0 80px;
+  background: #ffffff;
+  border-radius: 0px 0px 50px 50px;
+  height: 100px;
+  border: 5px solid #d9d9d9;
+  border-top: none;
+  ul {
+    padding: 35px 0px;
+    display: flex;
+    align-self: center;
+    justify-content: space-evenly;
+    .navli {
+      height: 100%;
+      transition: 0.5s;
+      padding: 0;
+      margin: 0;
+    }
+    #logo {
+      transition: 0.5s;
+      position: relative;
+      top: -20px;
+      left: -25px;
+      height: 75px;
+      width: 75px;
+    }
+  }
+}
+
+.navli:hover {
+  opacity: 0.3;
+}
+
+.nav #logo:hover {
+  opacity: 0.7;
+}
+.name {
+  position: relative;
+  top: 80px;
+  left: -15px;
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  tab-size: 200px;
+}
+
+.basket {
+  position: relative;
+  z-index: 1;
+  height: 700px;
+  border-radius: 50px;
+  background: #d9d9d9;
+  margin: 150px;
+  padding: 30px;
+  -webkit-box-shadow: 2px 6px 30px 10px rgba(34, 60, 80, 0.2);
+  -moz-box-shadow: 2px 6px 30px 10px rgba(34, 60, 80, 0.2);
+  box-shadow: 2px 6px 30px 10px rgba(34, 60, 80, 0.2);
+  .mint-square-list {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    .mint-square {
+      margin-top: 10px;
+      margin-bottom: 50px;
+      border-radius: 100px;
+      background: #b9e7d4;
+      height: 310px;
+      width: 280px;
+    }
+  }
+  .white-square-list {
+    position: relative;
+    z-index: 3;
+    left: -20px;
+    top: -750px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    .white-square {
+      position: sticky;
+      display: flex;
+      justify-content: space-evenly;
+      -webkit-box-shadow: 7px 8px 30px 1px rgba(34, 60, 80, 0.2);
+      -moz-box-shadow: 7px 8px 30px 1px rgba(34, 60, 80, 0.2);
+      box-shadow: 7px 8px 30px 1px rgba(34, 60, 80, 0.2);
+      margin-top: 10px;
+      margin-bottom: 90px;
+      border-radius: 100px;
+      background: #fff;
+      height: 270px;
+      width: 280px;
+      transition: 1s;
+    }
+    .white-square:hover {
+      height: 470px;
+      width: 480px;
+      -webkit-box-shadow: 0px 0px 30px 6px rgba(34, 60, 80, 0.2);
+      -moz-box-shadow: 0px 0px 30px 6px rgba(34, 60, 80, 0.2);
+      box-shadow: 0px 0px 30px 6px rgba(34, 60, 80, 0.2);
+    }
+  }
+  .under-basket {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #d9d9d9;
+    border-radius: 0 0 30px 30px;
+    position: absolute;
+    top: 750px;
+    height: 60px;
+    width: 300px;
+    right: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    -webkit-box-shadow: 2px 32px 30px 3px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 2px 32px 30px 3px rgba(34, 60, 80, 0.2);
+    box-shadow: 2px 32px 30px 3px rgba(34, 60, 80, 0.2);
+  }
+  .under-basket-list {
+    display: flex;
+    justify-content: space-evenly;
+    align-self: center;
+    width: 100%;
+    counter-reset: item;
+    list-style-type: none;
+    .num {
+      display: block;
+      background: #b9e7d4;
+      border-radius: 50px;
+      padding: 10px;
+    }
+    #three-point {
+      cursor: default;
+      list-style-type: none;
+      background: #b9e7d4;
+      border-radius: 50px;
+      padding: 10px;
+    }
+  }
+}
+
+#pointer-shop {
+  cursor: pointer;
+  background: #e6d1f8;
+  display: block;
+  border-radius: 50px;
+  padding: 10px;
+}
+
+footer {
+  background: black;
+  margin: 0 10px;
+  opacity: 0.5;
+  border-radius: 30px 30px 0 0;
+  padding-top: 10px;
+  .info {
+    color: #fff;
+    opacity: 1;
+    display: flex;
+    justify-content: space-evenly;
+    align-self: center;
+    .catalog {
+      color: #fff;
+      transition: 0.6s;
+    }
+    .about {
+      color: #fff;
+      transition: 0.6s;
+    }
+    .catalog:hover {
+      opacity: 0.8;
+    }
+    .about:hover {
+      opacity: 0.8;
+    }
+  }
+}
